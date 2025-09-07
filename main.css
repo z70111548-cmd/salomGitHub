@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f1f1f1;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.header {
+  background: #1a2a55;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 10px;
+}
+
+.steps {
+  background: #a0f0d0;
+  padding: 20px;
+  text-align: left;
+}
+
+.steps ul {
+  list-style: none;
+  padding: 0;
+}
+
+.steps li {
+  margin-bottom: 10px;
+}
+
+.steps li a {
+  color: blue;
+  text-decoration: none;
+}
+
+.results {
+  background: #f5d7b3;
+  padding: 20px;
+  text-align: left;
+}
